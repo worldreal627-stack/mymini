@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        Mini-project -practical
+
+1.Write a C++ program to demonstrate inheritance.
+CODE:
+#include <iostream>
+using namespace std;
+
+class Animal {
+public:
+       void breathe() {
+        cout << "My Dog is "; 
+    }
+};
+
+class Dog : public Animal {
+public:
+    void bark() {
+        cout << "barking!" << endl;
+    }
+};
+
+int main() {
+    Dog myDog;
+    
+    myDog.breathe(); // Prints "My Dog is "
+    myDog.bark();    // Prints "barking!"
+    
+    return 0;
+}
+
+
+2.Write a Java code to demonstrate exception handling.
+CODE:
+public class MyErrorCheck {
+    public static void main(String[] args) {
+        try {
+            // Step 1: The "Risky" Code
+            int result = 10 / 0; 
+            
+        } catch (Exception e) {
+            // Step 2: The "Safety Net"
+            System.out.println("Oops! You cannot divide by zero.");
+        }
+    }
+}
+
+
+3.Write a Java code to demonstrate garbage collection.
+CODE:
+public class SimpleGCExample {
+    public static void main(String[] args) {
+        // 1. Create an object
+        // 'myObject' is the label pointing to the data in memory
+        Object myObject = new Object();
+        System.out.println("Object created.");
+
+        // 2. Set the reference to null
+        // 'myObject' is now empty. The data in memory has no labels pointing to it.
+        // It is now 'trash' waiting for the Janitor (the GC).
+        myObject = null;
+        System.out.println("Reference removed. The object is now trash.");
+
+        // 3. Suggest collection
+        // You ask the Janitor to come by and clean up the trash.
+        System.gc();
+        System.out.println("Garbage collection requested.");
+    }
+}
+
+
+4.Create a Haskell program to implement the Fibonacci series.
+CODE:
+-- Calculate the nth Fibonacci number
+fib :: Integer -> Integer
+fib 0 = 0
+fib 1 = 1
+fib n = fib (n - 1) + fib (n - 2)
+
+main :: IO ()
+main = do
+    let n = 15
+    -- Print the 10th Fibonacci number
+    print (fib n)
+
+
+5.Write a Haskell program to implement a simple calculator.
+CODE:
+main :: IO ()
+main = do
+    putStrLn "Enter first number:"
+    n1 <- readLn :: IO Double
+    
+    putStrLn "Enter operator (+, -, *, /):"
+    op <- getLine
+    
+    putStrLn "Enter second number:"
+    n2 <- readLn :: IO Double
+    
+    -- Using a simple if-else chain to do the math
+    let result = if op == "+" then n1 + n2
+                 else if op == "-" then n1 - n2
+                 else if op == "*" then n1 * n2
+                 else n1 / n2
+                 
+    putStrLn ("Result: " ++ show result)
+
+
+    </p>
+</body>
+</html>
